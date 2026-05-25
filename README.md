@@ -2,6 +2,50 @@
 
 An interactive Streamlit application for computing and visualizing common matrix decomposition methods.
 
+## Open the App
+
+### Hosted version
+
+Open the app directly here:
+
+- https://tanmay-taneja-matrix-decompositions.streamlit.app/
+
+### Run locally
+
+If you want to run it on your own machine, follow these steps:
+
+1. Create a virtual environment.
+
+```bash
+python -m venv .venv
+```
+
+2. Activate the virtual environment.
+
+Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+macOS/Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+3. Install dependencies.
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Run the app.
+
+```bash
+streamlit run app.py
+```
+
 ## Features
 
 - Manual matrix entry with stable per-cell inputs
