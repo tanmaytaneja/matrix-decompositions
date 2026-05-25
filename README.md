@@ -97,7 +97,7 @@ streamlit run app.py
 ## Project Structure
 
 ```text
-matrix-decomposition-app/
+matrix-decompositions/
 |-- app.py
 |-- decomposition/
 |   |-- __init__.py
@@ -188,10 +188,6 @@ PCA treats rows as observations and columns as features. The app centers each co
 
 PCA is useful for dimensionality reduction and understanding which directions explain the most variation in a dataset.
 
-## Screenshots
-
-Run the app with `streamlit run app.py`, compute a decomposition, and add screenshots here before final submission if your course portal requires them.
-
 ## Notes
 
 - LU, Eigenvalue, and Cholesky decompositions require square matrices.
@@ -205,7 +201,7 @@ Run the app with `streamlit run app.py`, compute a decomposition, and add screen
 ## Rubric Coverage
 
 - Correctness: Uses NumPy/SciPy decomposition routines with reconstruction checks.
-- UI/UX: Streamlit interface supports manual entry, CSV upload, visual output views, heatmaps, downloads, and persistent output state.
+- UI/UX: Streamlit interface supports manual entry, CSV upload, visual output views, heatmaps, downloads, and interactive comparison views.
 - Code quality: Each decomposition is represented by a class with a shared interface for validation, decomposition, labels, steps, and reconstruction checks.
 - Error handling: Invalid numeric input, incompatible matrix shapes, singular edge cases, and Cholesky requirements are handled with clear messages.
 - Documentation: Setup, structure, features, method explanations, and notes are included in this README.
